@@ -40,7 +40,13 @@ Group coursework project for Industrial Instrumentation (Instrumentasi), Automat
 
 ## My contribution
 
-- Designed the smart exhaust prototype, from the circuit to the physical design
+As a member of a three-person team, I was responsible for the hardware design of the smart exhaust prototype, from the electronic circuit to the physical design:
+
+- **Circuit design:** Designed the electronic circuit that connects the TMP36 temperature sensor and the MQ-2 gas sensor to the Arduino analog inputs, a MOSFET-driven DC fan, and a 16x2 I2C LCD for status display.
+- **Physical prototype design:** Created the physical design of the smart exhaust prototype (see the design image above).
+- **System integration:** Combined the circuit and the physical design into the working prototype that was tested on hardware.
+
+**Skills applied:** circuit design, sensor integration (TMP36, MQ-2), MOSFET load switching, I2C LCD interface, prototype design.
 
 ## Hardware
 
